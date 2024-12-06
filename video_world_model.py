@@ -15,6 +15,7 @@ class VideoEncoder(nn.Module):
             nn.AdaptiveAvgPool2d((8, 8))  # Fixed output size of (8, 8) for each channel
         )
 
+
         # Calculate the flattened size after CNN and pooling
         example_input = torch.rand(1, 3, 64, 64)  # Use actual input size if different
         flattened_size = self.cnn(example_input).view(1, -1).size(1)

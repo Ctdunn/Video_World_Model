@@ -85,5 +85,6 @@ os.makedirs(save_dir, exist_ok=True)
 torch.save(model.state_dict(), os.path.join(save_dir, "video_world_model.pth"))
 print(f"Model saved in {save_dir}/video_world_model.pth")
 
+
 # Close the TensorBoard writer
 #writer.close()

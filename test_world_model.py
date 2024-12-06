@@ -40,6 +40,7 @@ if __name__ == '__main__':
     )
     env = GymWrapper(env)
 
+
     # Load trained world model
     obs_dim = 42
     action_dim = 8
